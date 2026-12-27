@@ -16,9 +16,10 @@ header, footer {
   gap: .5rem 1.5rem;
   padding: 1rem 5vw;
 }
-header { justify-content: space-between; }
+header { justify-content: space-between; align-items: center; }
 nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
-.logo { font-weight: 800; text-transform: uppercase; }
+/* Logo tauschen: bilder/logo.png ersetzen */
+.logo img { display: block; height: 4rem; }
 footer { justify-content: center; font-size: .9rem; }
 
 /* Diashow: alle Bilder liegen übereinander, nur .aktiv ist sichtbar */
