@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt – Itachi Riot</title>
+  <meta name="description" content="Anfragen und Auftrittswünsche an die J-Rock-Band Itachi Riot.">
+  <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">Itachi Riot</a>
+    <nav>
+      <a href="index.html">Start</a>
+      <a href="band.html">Band</a>
+      <a href="live.html">Live</a>
+      <a href="medien.html">Medien</a>
+      <a href="kontakt.html" aria-current="page">Kontakt</a>
+    </nav>
+  </header>
+
+  <main class="kontakt">
+    <h1>Bei Anfragen und Auftrittswünschen melde dich gerne bei uns!</h1>
+
+    <!-- Noch ohne Versand: Sobald er steht, "disabled" und den Hinweis entfernen -->
+    <form method="post">
+      <label for="email">Ihre E-Mail-Adresse</label>
+      <input id="email" name="email" type="email" placeholder="E-Mail eingeben" autocomplete="email" required>
+
+      <label for="nachricht">Nachricht</label>
+      <textarea id="nachricht" name="nachricht" rows="6" required></textarea>
+
+      <label class="zustimmung">
+        <input name="zustimmung" type="checkbox" required>
+        Ich bin damit einverstanden, dass meine Daten für den angegebenen Zweck verwendet werden
+      </label>
+
+      <button disabled>Absenden</button>
+      <p>Das Formular ist noch nicht aktiv.</p>
+    </form>
+  </main>
+
+  <footer>
+    <a href="impressum.html">Impressum</a>
+    <a href="datenschutz.html">Datenschutz</a>
+  </footer>
+</body>
+</html>
