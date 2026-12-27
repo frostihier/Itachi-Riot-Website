@@ -21,6 +21,15 @@ nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
 /* Logo tauschen: bilder/logo.png ersetzen */
 .logo img { display: block; height: 4rem; }
 footer { justify-content: center; font-size: .9rem; }
+/* Startseite: Kopfzeile liegt über der Diashow, Verlauf und Schatten halten das Menü lesbar */
+.ueber-bild {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 1;
+  padding: 2.5rem 5vw 7rem;
+  background: linear-gradient(#000c, transparent);
+  text-shadow: 0 0 .2rem #000, 0 0 .8rem #000;
+}
 
 /* Diashow: alle Bilder liegen übereinander, nur .aktiv ist sichtbar */
 .diashow { position: relative; height: 75vh; overflow: hidden; }
