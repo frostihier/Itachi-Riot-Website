@@ -61,3 +61,16 @@ h1 { font-size: clamp(2.5rem, 10vw, 6rem); line-height: 1; text-transform: upper
 .mitglieder img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
 .mitglieder h3 { margin-top: .5rem; }
 .mitglieder p { font-size: 1rem; line-height: 1.4; }
+
+/* Kontakt */
+.kontakt { max-width: 65rem; margin: auto; padding: 3rem 5vw; }
+.kontakt h1 { font-size: clamp(1.6rem, 5vw, 2.5rem); line-height: 1.2; text-transform: none; }
+.kontakt label { display: block; margin: 2rem 0 .5rem; font-weight: 700; }
+.kontakt label:not(.zustimmung) { font-size: .9rem; letter-spacing: .08em; text-transform: uppercase; }
+.kontakt input, .kontakt textarea, .kontakt button { padding: 1rem; border: 0; font: inherit; }
+.kontakt [type=email], .kontakt textarea { display: block; width: 100%; resize: vertical; }
+.kontakt .zustimmung { display: flex; align-items: center; gap: .75rem; margin: 1.5rem 0; }
+.kontakt [type=checkbox] { flex: none; width: 1.5rem; height: 1.5rem; }
+.kontakt button { padding: 1rem 2rem; background: #ff5a4f; color: #111; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.kontakt button:disabled { opacity: .5; }
+.kontakt form p { margin-top: .75rem; }
